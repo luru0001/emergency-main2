@@ -1,0 +1,206 @@
+:root {
+  /* --------------- FONT & BAGGRUND --------------- */
+  --color-bg: #ebd7f8; /* bagrund */
+  --primary-font-color: #5929bf; /* font */
+  --color-text: #5929bf; /* p font farve  */
+  --color-text-inverted: #5929bf; /* overskift font farve*/
+  --treknap-text-color: #5929bf; /* underrubrik font farve på instruction siden*/
+
+  /* --------------- MENU --------------- */
+  /* nærkontakt og indberet knap */
+  --color-menu-bg: #c2a1f4; /* boks bag "nærkontakt og indberet" */
+  --color-link-bg: #f7eaff; /* nærkontakt og indberet knap */
+  --color-link-hover: #fff; /* når musen er på nærkontakt og indberet knapper */
+  --color-link-active: #99958f; /* farven når man trykker på nærkontakt og indberet knapper */
+  --border-radius-links: 1px;
+  /* Logo */
+  --color-logotype-bg: #c2a1f4; /* boks bag "logo" */
+  --color-text-logotype: #5929bf; /* logo tekst*/
+  --font-logotype-size: 1rem;
+  /* --------------- HEADER --------------- */
+  --color-head-bg: #cfb2f3; /* boks bag "danmarks byliv er i fare" */
+  /* --------------- ARTIKEL BOKSE --------------- */
+  /* Headlines og rubrik */
+  --font-h1-size: 2rem;
+  --font-weight-bold: 700;
+  --font-sub1-size: 2rem;
+  --font-h2-size: 1rem;
+  --font-h3-size: 1rem;
+  --color-headline-bg: #f7eaff; /* overskifte bokse i news bokse */
+  --color-headline-text-page: #5929bf;
+
+  /*  Marginer */
+  --margin-head-bottom: 5px;
+
+  /* Borders */
+  --border-radius: 5px;
+
+  --color-card-bg: #c2a1f4; /* artikel boks i venstre side */
+  --color-cta-card-bg: #fadada; /* højre nyheds boks */
+  /* news-cards */
+  --color-news-bg: #c2a1f4; /* højre nyheds boks */
+  --color-news-bg-inverted: #e7dafa;
+  --color-cta-newscard-bg: #e7dafa;
+  --color-cta-newscard-bg-inverted: #c2a1f4;
+
+  /* Fonts */
+  --font-family-sans: ui-sans-serif;
+  /* --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700; */
+
+  /* Text sizes */
+  --logotype-size: 1rem;
+  --headline1-size: 2rem;
+  --headline2-size: 1rem;
+  --headline3-size: 1rem;
+  --bodytext-size: 1rem;
+  --cta-text-size: 1rem;
+  --followup-text-size: 1rem;
+  --form-submit-size: 1rem;
+
+  /* Infographics */
+  --color-info-bg: #c2a1f4; /* bokse bag flue  */
+  --treknap-font-weight: medium; /* underrubrik font farve på instruction siden*/
+  --info-text-color: #5929bf; /* teksten som ændre sig i højre boks ved siden af fluen */
+  --info-font-weight: medium; /* teksten som ændre sig i højre boks ved siden af fluen */
+  --fly-button-bg: #7b6baf; /* knap baggrunds farve under flue sektion */
+  /* --------------- FOOTER --------------- */
+  --footer-bg: #c2a1f4; /* footer baggrunds farve */
+}
+/* ------------------------- DARK MODE ------------------------- */
+html[data-theme="dark"] {
+  /* ------- FONT & BAGGRUND ------- */
+  --color-bg: #540863; /* bagrund */
+  --primary-font-color: #ffffff; /* font på dark light mode*/
+  --color-text: #ffffff; /* font på p*/
+  --color-text-inverted: #ffffff; /* overskift font farve*/
+  --color-headline-text-page: #ffffff; /* "breaking news" overskift */
+
+  /* ------- MENU ------- */
+  --color-menu-bg: #5a1281; /* boks bag "nærkontakt og indberet" */
+  --color-logotype-bg: #5a1281; /* boks bag "logo" */
+  --color-text-logotype: #ffffff; /* logo tekst*/
+  --color-link-bg: #87119f; /* nærkontakt og indberet knap */
+  --color-link-hover: #ffffff; /* når musen er på nærkontakt og indberet knapper */
+  --color-link-active: #bbbbbb; /* farven når man trykker på nærkontakt og indberet knapper */
+
+  /* ------- HEADER ------- */
+  --color-head-bg: #7820a8; /* boks bag "danmarks byliv er i fare" */
+
+  /* ------- ARTIKEL BOKSE ------- */
+  --color-card-bg: #7820a8; /* artikel boks i venstre side */
+  --color-news-bg: #893dc7; /* højre nyheds boks */
+  --color-headline-bg: #87119f; /* overskifte bokse i artiklerne boks i venstre side */
+  /* ------- FLUE SIDEN------- */
+  --treknap-text-color: #ffffff; /* underrubrik font farve på instruction siden*/
+  --color-info-bg: #7820a8; /* bokse bag flue  */
+  --info-text-color: #ffffff; /* teksten som ændre sig i højre boks ved siden af fluen */
+  --fly-button-bg: #87119f; /* knap baggrunds farve under flue sektion */
+  /* ------- FOOTER ------- */
+  --footer-bg: #5a1281; /* footer baggrunds farve */
+}
+/* --------------- Flue side sektion --------------- */
+/* underubrik tekst*/
+.treknap-text {
+  color: var(--treknap-text-color);
+  width: 700px;
+  font-weight: var(--treknap-font-weight);
+}
+
+/* fluens størrelsene */
+.fly-wrapper {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  margin: 0 auto;
+}
+
+/* så kroppen og anisgt fylder hele boksen */
+.fly-body,
+.fly-face {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* lag */
+.fly-body {
+  z-index: 1;
+}
+
+.fly-face {
+  z-index: 2;
+}
+
+/* Knapper under fluen */
+.fly-buttons {
+  width: 700px;
+  margin: 0 auto;
+  display: flex;
+  gap: 10px;
+}
+
+.fly-buttons button {
+  flex: 1;
+  padding: 10px 14px;
+  border: none;
+  background: var(--fly-button-bg);
+  color: #f7eaff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: 0.2s;
+  text-align: center;
+}
+
+.fly-buttons button:hover {
+  background: #555;
+}
+
+/* Info-tekst højre side */
+/* overskrift i boksen */
+#infoBox h3,
+.info-box h3 {
+  margin: 0 0 10px 0;
+  font-size: 1.1rem; /* lidt mindre end h2 */
+  line-height: 1.2;
+  text-align: center;
+  font-weight: bold;
+}
+
+#infoBox p,
+.info-box p {
+  margin: 0;
+  line-height: 1.5;
+  white-space: pre-line;
+  color: var(--info-text-color);
+  font-size: 0.98rem;
+  font-weight: var(--treknap-font-weight);
+}
+/* dark/light mode knappen */
+nav #theme-toggle {
+  padding: 3px;
+  font-size: 0.8rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  background: var(--color-link-bg);
+  color: var(--primary-font-color);
+  margin-right: 12px;
+  transition: 0.2s;
+}
+
+/* footer*/
+footer {
+  background: var(--footer-bg);
+  padding: 20px;
+  border-radius: 10px;
+  margin: 40px auto;
+  width: 100%;
+  text-align: center;
+}

@@ -1,0 +1,154 @@
+/* --------------------- FORMULAR-------------------------------*/
+:root {
+  --form-background-color: #fff; /* indre boks i formularen med tingene i  */
+}
+#webform {
+  background-color: var(--form-background-color);
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  padding: 2rem;
+  border-radius: 10px;
+}
+
+#webform label {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+#webform input,
+#webform textarea {
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: #eaf0ff;
+  font-size: 0.9rem;
+}
+
+#webform input.error,
+#webform textarea.error {
+  border-color: red;
+  background-color: #ffecec;
+}
+
+#webform .checkboxes {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+#webform .submit-btn {
+  background-color: #ff5b22;
+  color: white;
+  font-weight: bold;
+  padding: 0.8rem 1.2rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  align-self: flex-start;
+  transition: 0.2s;
+}
+
+#webform .submit-btn:hover {
+  background-color: #e04b18;
+}
+
+/* ------------------------------
+   SEKTIONSBAGGRUND
+--------------------------------*/
+
+#form-section,
+#form-summary {
+  background-color: var(--info-background-color);
+  padding: 0;
+}
+
+/* ------------------------------
+   OPSAMLING
+--------------------------------*/
+
+#form-summary {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background-color: #eaf0ff;
+  border-radius: 10px;
+  border: 1px solid #d0d7e6;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.05);
+}
+
+#form-summary h2 {
+  line-height: 3rem;
+  text-align: center;
+  background-color: black;
+  color: white;
+  padding: 0.5rem;
+  border-radius: 5px;
+}
+
+#form-summary p {
+  font-size: 0.8rem;
+  line-height: 1.3;
+  margin: 0 0 1.2rem 0;
+  padding: 0;
+}
+
+#summary-output {
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+#summary-output ul {
+  list-style: disc;
+  margin-left: 1.5rem;
+}
+
+/* ------------------------------
+   LAYOUT – FORMULAR OG OPSAMLING SIDE OM SIDE
+--------------------------------*/
+
+#form-wrapper {
+  display: grid !important;
+  grid-template-columns: 700px 500px !important; /* VENSTRE = formular, HØJRE = opsamling */
+  column-gap: 1rem;
+  align-items: stretch; /* 👈 Gør begge bokse lige høje */
+  justify-content: center;
+  max-width: 1200px; /* matcher layoutets bredde */
+  margin: 2rem auto; /* centrer det hele */
+  padding: 0;
+}
+
+/* Sørg for, at de starter på samme linje og strækker sig lige højt */
+#form-section,
+#form-summary {
+  align-self: stretch; /* 👈 Gør dem lige høje */
+  height: 100%; /* sikrer fuld højde */
+  width: 100%;
+}
+
+/* Fjern topmargin på opsamlingen, så den flugter med formularen */
+#form-summary {
+  margin-top: 0 !important;
+}
+
+/* Formularboks (venstre) */
+#form-section {
+  padding: 2rem;
+  border-radius: 10px;
+  border: 1px solid #d0d7e6;
+  background-color: #f9faff;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.05);
+  width: 100%;
+}
+
+/* Responsivt fallback: under hinanden på mobil */
+@media (max-width: 1240px) {
+  #form-wrapper {
+    grid-template-columns: 1fr !important;
+    align-items: start; /* fjern højde-ensretning */
+  }
+
+  #form-summary {
+    margin-top: 1rem !important;
+    height: auto;
+  }
+}

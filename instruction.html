@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/custom.css" />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/burger.css" />
+    <link rel="stylesheet" href="css/cards.css" />
+    <link rel="stylesheet" href="css/infographic.css" />
+    <link rel="icon" type="image/svg" href="img/warning.svg" />
+    <title>Emergency Site</title>
+  </head>
+
+  <body id="instruction">
+    <header>
+      <nav>
+        <div id="logotype-wrapper" class="logo">
+          <a href="index.html"> LOGO-TYPE </a>
+        </div>
+        <button id="theme-toggle">Dark mode</button>
+        <ul class="menu">
+          <li><a class="menuItem" href="instruction.html">Nærkontakt </a></li>
+          <li><a class="menuItem" href="register.html">Indberet</a></li>
+        </ul>
+        <button class="burger">
+          <span class="line"></span>
+          <span class="line"></span>
+          <span class="line"></span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Guide til at ødelægge stemningen for fluen</h1>
+
+      <p class="treknap-text">
+        <strong>Fluen:</strong> Nattens mindste men mest observante gæst. Prøv
+        at trykke på en af knapperne, og se hvordan fluen reagerer.
+      </p>
+
+      <!-- ⭐⭐ FLUESEKTI-->
+      <section class="info-graphic">
+        <div class="fly-wrapper">
+          <!-- Basis kroppen (altid synlig) -->
+          <img src="img/basis_krop.svg" class="fly-body" alt="Fluekrop" />
+
+          <!-- Ansigt (starter som glad) -->
+          <img
+            src="img/glad.svg"
+            class="fly-face"
+            id="flyFace"
+            alt="Flueansigt"
+          />
+        </div>
+
+        <!-- Knapperne under fluen -->
+        <div class="fly-buttons">
+          <button data-face="img/sideeye.svg">Springe over</button>
+          <button data-face="img/suprised.svg">Skubbet</button>
+          <button data-face="img/sad.svg">Vennerne går</button>
+          <button data-face="img/glad.svg">Glad flue</button>
+        </div>
+      </section>
+      <!-- ⭐⭐ /FLUE-SEKTION SLUT ⭐⭐ -->
+
+      <!-- ⭐⭐ HØJRE INFO-TEKST ⭐⭐ -->
+      <section class="info-text">
+        <aside id="infoBox" class="info-box">
+          <h3 id="infoTitle">Fluen på klub</h3>
+          <p id="infoText">
+            Tryk på en af de 4 knapper nedenfor for at se, hvordan fluen
+            reagerer, når du er uhøflig over for den på klubben og lær, hvordan
+            du kan redde klubkulturen én høflig handling ad gangen.
+          </p>
+        </aside>
+      </section>
+    </main>
+
+    <footer>
+      <nav class="some">
+        <ul>
+          <li><a href=""> <strong> Fluens klubguide:</strong></a></li>
+          <li><a href="">Om os</a></li>
+          <li><a href="">Vores historie</a></li>
+          <li><a href="">Fluerne</a></li>
+        </ul>
+      </nav>
+      <nav class="another">
+        <ul>
+          <li><a href=""><strong> Sociale medier:</strong></a></li>
+          <li><a href="">Facebook</a></li>
+          <li><a href="">Instagram</a></li>
+          <li><a href="">Tiktok</a></li>
+        </ul>
+      </nav>
+      <nav class="yetanother">
+        <ul>
+          <li><a href=""><strong> Kontakt:</strong></a></li>
+          <li><a href="">Ofte stillede spørgsmål (FAQ)
+</a></li>
+          <li><a href="">Email: fluens@klubguide.dk
+</a></li>
+          <li><a href="">Telefon: +45 XX XX XX XX
+</a></li>
+        </ul>
+        <nav class="yetanother">
+        <ul>
+          <li><a href=""><strong> Juridisk:</strong></a></li>
+          <li><a href="">Privatlivspolitik</a></li>
+          <li><a href="">Cookiepolitik</a></li>
+          <li><a href="">Brugsvilkår</a></li>
+        </ul>
+      </nav>
+    </footer>
+
+    <script src="js/burger.js"></script>
+    <script src="js/fly.js"></script>
+    <script src="js/darkmode.js"></script>
+  </body>
+</html>

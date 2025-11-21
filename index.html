@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/custom.css" />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/burger.css" />
+    <link rel="stylesheet" href="css/cards.css" />
+    <link rel="stylesheet" href="css/index.css" />
+    <link rel="icon" type="image/svg" href="img/warning.svg" />
+    <title>Emergency Site</title>
+  </head>
+
+  <body id="frontpage">
+    <header>
+      <nav>
+        <div id="logotype-wrapper" class="logo">
+          <a href="index.html"> LOGO-TYPE </a>
+        </div>
+        <button id="theme-toggle">Dark mode</button>
+        <ul class="menu">
+          <li><a class="menuItem" href="instruction.html">Nærkontakt</a></li>
+          <li><a class="menuItem" href="register.html">Indberet</a></li>
+        </ul>
+        <button class="burger">
+          <span class="line"></span>
+          <span class="line"></span>
+          <span class="line"></span>
+        </button>
+      </nav>
+    </header>
+    <section id="main-disclamer">
+      <div id="main-disclamer-content">
+        <img src="img/warning.svg" alt="ICON" />
+        <div>
+          <h1>DANMARKS BYLIV ER I FARE</h1>
+          <p class="sub">
+            Uhøfligheden har overtaget nattelivet - fluen har set det hele.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <section id="daily">
+        <article class="daily_card">
+          <img src="img/news/ked.png" alt="en ked af det flue" />
+          <div class="daily_text">
+            <h2>Når bylivet går flueforkert</h2>
+            <p>Tre måder at gøre fluen ked af det på</p>
+            <a href="instruction.html" class="cta_btn">Se mere</a>
+          </div>
+        </article>
+        <!--- fluens råd drop down artikel-->
+        <article class="daily_card">
+          <img src="img/news/flueben.png" alt="en glad flue" />
+          <div class="daily_text">
+            <h2>Fluens råd til et bedre natteliv</h2>
+            <p>
+              Fluen har overlevet nattens kaos i årevis. Her er dens tips til,
+              hvordan man holder festlighederne glade og uhøfligheden nede.
+            </p>
+
+            <details>
+              <summary class="cta_btn">Se mere</summary>
+              <p>
+                Fluen har været med længe og har set, hvordan aftener kan blive
+                til gode minder, hvis man behandler hinanden ordentligt. <br />
+                Spring ikke over køen, skub ikke i baren, og husk at sige
+                undskyld, hvis du alligevel kommer til det. Vær opmærksom på
+                folk omkring dig og hjælp, hvis nogen virker utrygge eller er
+                blevet væk. Hold telefonen åben for den ven, der altid
+                forsvinder, og sørg for at dine alt for fulde venner kommer
+                sikkert hjem. Ingen skal stå alene udenfor midt om natten. Vær
+                sød, dans, grin og nyd stemningen. Nattelivet bliver bedre, når
+                vi passer på hinanden og husker, at det handler om at have det
+                sjovt sammen.
+              </p>
+            </details>
+          </div>
+        </article>
+
+        <article class="daily_card">
+          <img src="img/news/danse.png" alt="en glad flue som danser" />
+          <div class="daily_text">
+            <h2>Fluen anbefaler: De bedste steder at svinge benene</h2>
+            <p>
+              Fluen har fløjet over byens natteliv og vurderet, hvor
+              dansegulvene virkelig lever. Her er dens topvalg – steder hvor
+              selv en lille flue kan svinge sine ben uden at blive skubbet,
+              glemt eller overset.
+            </p>
+            <details>
+              <summary class="cta_btn">Se mere</summary>
+              <h3>Diskotek Støvguld</h3>
+              <p>
+                En gammel lagerhal forvandlet til et glitrende danserum med
+                discolys, levende DJ-sæt og sene grin. Her er der plads til både
+                de stilsikre og de spontane, og energien på gulvet smitter. Du
+                går derfra med ømme fødder og et smil, der varer til næste
+                weekend.
+              </p>
+              <h3>Klub Mellemrum</h3>
+              <p>
+                En skjult perle mellem to baggårde. Her er tempoet lidt
+                roligere, musikken mere drømmende, og folk lidt mere nærværende.
+                Et sted til lange samtaler, langsomme dansetrin og nætter, der
+                ikke haster.
+              </p>
+              <h3>Høj Fluefaktor</h3>
+              <p>
+                Et festligt mix af kitsch og kærlighed. Her finder du blinkende
+                lyskæder, plastikplanter og en DJ, der tager imod ønsker med et
+                smil. Ingen tager sig selv for alvorligt, og det gør aftenerne
+                legende og frie.
+              </p>
+              <h3>Bar Flueben</h3>
+              <p>
+                Et lille sted med stor charme. Her mødes folk om lave borde og
+                bløde lys, inden de bevæger sig ud på dansegulvet. Bartenderne
+                kender dit navn, musikken er funky og glad, og man ender næsten
+                altid i en samtale med en fremmed, man håber at møde igen.
+              </p>
+            </details>
+          </div>
+        </article>
+      </section>
+
+      <section id="breaking">
+        <!--- Kø-krise artikel --->
+        <article class="news_card">
+          <h3>Kø-krise på klubben</h3>
+          <p>
+            Flere fluer forlod barområdet i protest, efter at en gruppe snød sig
+            foran i køen.
+          </p>
+          <img
+            src="img/news/foran-bar.png"
+            alt="En flue springer over de andre fluer i bar-køen"
+          />
+          <button popovertarget="pop_ko" class="cta_btn">Læs mere</button>
+        </article>
+
+        <div popover id="pop_ko">
+          <h2>Kø-krise på klubben</h2>
+          <p>
+            Der udbrød kaos på natklubben “Sukkerkanten” i aftes, da en gruppe
+            fluer angiveligt snød sig foran i barens kø. Ifølge flere øjenvidner
+            havde de ventende fluer stået pænt og summet på stedet i næsten tyve
+            minutter, da en flok nyankomne pludselig fløj direkte hen over køen
+            og landede på bardisken.
+          </p>
+          <p>
+            “Det er simpelthen respektløst. Vi stod her først,” udtaler den
+            frustrerede stamflue Fritze Fregat, som tilføjer, at “det ikke er
+            første gang nogen prøver at snyde med vingerne.”
+          </p>
+          <p>
+            Ledelsen på klubben afviser, at der er tale om en egentlig krise,
+            men lover at tage affære. “Vi overvejer at indføre et system, så
+            fluerne kan få et nummer i stedet for at flyve på kryds og tværs,”
+            lyder det i en kort udtalelse. Indtil videre har klubben dog kun sat
+            et skilt op ved baren: “Hold vingerne for jer selv – alle får en
+            slurk til sidst.”
+          </p>
+        </div>
+
+        <!---Flue til skade artikel --->
+        <article class="news_card">
+          <h3>Flue sendt på skadestuen efter dansegulvskaos</h3>
+          <p>
+            Nattens dans endte dramatisk, da en overivrig gæst væltede fluen i
+            et voldsomt hofte-sving. Vidner beskriver scenen som “ren
+            fluekatastrofe.”
+          </p>
+          <img
+            src="img/news/skade.png"
+            alt="Flue er på hospitalet med brækket ben"
+          />
+          <button class="cta_btn" popovertarget="pop_skade">Læs mere</button>
+        </article>
+
+        <div popover id="pop_skade">
+          <h2>Flue sendt på skadestuen efter dansegulvskaos</h2>
+          <p>
+            Der udbrød drama på natklubben “Vingeslaget” natten til søndag, da
+            en flue måtte sendes på skadestuen efter et voldsomt sammenstød på
+            dansegulvet.
+          </p>
+          <p>
+            “Det lignede en helt almindelig fest, indtil det pludselig blev ren
+            fluekatastrofe,” fortæller en rystet tilskuer.
+          </p>
+          <p>
+            Ledelsen på Vingeslaget bekræfter hændelsen og lover at se nærmere
+            på sikkerheden på dansegulvet. “Vi elsker, når gæsterne giver den
+            gas, men der skal være plads til alle – også dem med små vinger,”
+            lyder det i en kort udtalelse.
+          </p>
+        </div>
+
+        <!--- DJ artikel --->
+        <article class="news_card">
+          <h3>DJ’en nægter at spille Ice Ice Baby</h3>
+          <p>
+            Stemningen gik fra euforisk til iskold, da DJ’en sprang hittet “Ice
+            Ice Baby” over.
+          </p>
+          <img
+            src="img/news/icebaby.png"
+            alt="DJ nægter at spille flue-hittet Ice Ice Baby og fluer bliver sure"
+          />
+          <button class="cta_btn" popovertarget="pop_ice">Læs mere</button>
+        </article>
+
+        <div popover id="pop_ice">
+          <h2>DJ’en nægter at spille Ice Ice Baby</h2>
+          <p>
+            Stemningen gik fra euforisk til iskold på natklubben “BuzzBar” i går
+            aftes, da DJ’en nægtede at spille publikums yndlingsnummer “Ice Ice
+            Baby”.
+          </p>
+          <p>
+            DJ’en, der optrådte under navnet DJ Møl, forsvarede senere
+            beslutningen. “Jeg nægter at spille den sang. Den er overfrosset og
+            overbrugt,” udtalte han, mens han miksede videre.
+          </p>
+          <p>
+            Ledelsen på BuzzBar forsøger nu at dæmpe situationen og forsikrer,
+            at der stadig er “plads til både klassikere og eksperimenter” i
+            musikken. Klubben lover, at Ice Ice Baby muligvis vender tilbage på
+            playlisten, “når isen er smeltet mellem DJ’en og publikum.”
+          </p>
+        </div>
+      </section>
+    </main>
+
+   <footer>
+      <nav class="some">
+        <ul>
+          <li><a href=""> <strong> Fluens klubguide:</strong></a></li>
+          <li><a href="">Om os</a></li>
+          <li><a href="">Vores historie</a></li>
+          <li><a href="">Fluerne</a></li>
+        </ul>
+      </nav>
+      <nav class="another">
+        <ul>
+          <li><a href=""><strong> Sociale medier:</strong></a></li>
+          <li><a href="">Facebook</a></li>
+          <li><a href="">Instagram</a></li>
+          <li><a href="">Tiktok</a></li>
+        </ul>
+      </nav>
+      <nav class="yetanother">
+        <ul>
+          <li><a href=""><strong> Kontakt:</strong></a></li>
+          <li><a href="">Ofte stillede spørgsmål (FAQ)
+</a></li>
+          <li><a href="">Email: fluens@klubguide.dk
+</a></li>
+          <li><a href="">Telefon: +45 XX XX XX XX
+</a></li>
+        </ul>
+        <nav class="yetanother">
+        <ul>
+          <li><a href=""><strong> Juridisk:</strong></a></li>
+          <li><a href="">Privatlivspolitik</a></li>
+          <li><a href="">Cookiepolitik</a></li>
+          <li><a href="">Brugsvilkår</a></li>
+        </ul>
+      </nav>
+    </footer>
+
+    <script src="js/burger.js"></script>
+    <script src="js/darkmode.js"></script>
+  </body>
+</html>

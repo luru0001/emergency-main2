@@ -1,0 +1,62 @@
+/* --------------- pop op i højre side --------------- */
+[popover] {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-height: 90vh;
+  max-width: 50ch;
+  width: 70vw;
+  margin: 0;
+  padding: 24px;
+  background-color: #e7dafa;
+  font-family: "Poppins", Arial, sans-serif;
+  border: 2px solid #5929bf;
+  border-radius: 12px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.25);
+  line-height: 1.5;
+}
+
+[popover] h2 {
+  text-align: center;
+  color: #5929bf;
+  margin-top: 0;
+  margin-bottom: 16px;
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+[popover] p {
+  margin-bottom: 1em;
+  font-size: 1rem;
+  color: #5929bf;
+}
+
+[popover]::backdrop {
+  backdrop-filter: blur(20px);
+  background-color: rgba(0, 0, 0, 0.35);
+}
+/* --------------- fold down op i venstre side --------------- */
+.cta_btn {
+  display: inline-block;
+  padding: 0.4rem 1rem;
+  background-color: var(--color);
+  color: var(--color-text-inverse);
+  text-decoration: none;
+  width: max-content;
+  border-radius: var(--border-radius);
+  margin: 20px 0;
+}
+
+.news_card .cta_btn {
+  background-color: var(--color);
+}
+
+.news_card:nth-of-type(2n) .cta_btn {
+  background-color: var(--color-alt);
+  color: var(--color-text);
+}
+
+.cta_btn:after {
+  margin-left: 1rem;
+}

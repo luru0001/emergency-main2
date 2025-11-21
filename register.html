@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/custom.css" />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/burger.css" />
+    <link rel="stylesheet" href="css/cards.css" />
+    <link rel="stylesheet" href="css/forms.css" />
+    <link rel="icon" type="image/svg" href="img/warning.svg" />
+
+    <title>Emergency Site</title>
+  </head>
+  <body id="register">
+    <header>
+      <nav>
+        <div id="logotype-wrapper" class="logo">
+          <a href="index.html"> LOGO-TYPE </a>
+        </div>
+        <button id="theme-toggle">Dark mode</button>
+        <ul class="menu">
+          <li><a class="menuItem" href="instruction.html">Nærkontakt </a></li>
+          <li><a class="menuItem" href="register.html">Indberet</a></li>
+        </ul>
+        <button class="burger">
+          <span class="line"></span>
+          <span class="line"></span>
+          <span class="line"></span>
+        </button>
+      </nav>
+    </header>
+    <main>
+      <h1>INDBERET</h1>
+
+      <div id="form-wrapper">
+        <!-- Venstre boks -->
+        <section id="form-section">
+          <article id="form-info">
+            <h2>Hvad ødelægger en god bytur for dig?</h2>
+            <p>
+              Hjælp os med at forstå, hvad der kan dræbe stemningen i
+              nattelivet. Udfyld formularen herunder og del dine oplevelser –
+              anonymt eller med navn.
+            </p>
+          </article>
+
+          <form id="webform" novalidate>
+            <h3>Dine oplysninger</h3>
+
+            <label for="name">Navn</label>
+            <input type="text" id="name" name="name" placeholder="Dit navn" />
+
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="din@email.dk"
+            />
+
+            <label for="phone">Telefonnummer</label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="fx 12345678"
+            />
+
+            <label for="address">Adresse</label>
+            <input
+              type="text"
+              id="address"
+              name="address"
+              placeholder="Din adresse"
+            />
+
+            <h3>Hvad ødelægger en bytur for dig?</h3>
+            <p><em>Sæt flueben ved det, der dræber stemningen</em></p>
+
+            <div class="checkboxes">
+              <label
+                ><input type="checkbox" value="Bliver skubbet på dansegulvet" />
+                Bliver skubbet på dansegulvet</label
+              >
+              <label
+                ><input type="checkbox" value="Springes over i køen" /> Springes
+                over i køen</label
+              >
+              <label
+                ><input
+                  type="checkbox"
+                  value="Vennerne forsvinder uden at sige farvel"
+                />
+                Vennerne forsvinder uden at sige farvel</label
+              >
+              <label
+                ><input type="checkbox" value="Bliver råbt af ved baren" />
+                Bliver råbt af ved baren</label
+              >
+              <label
+                ><input type="checkbox" value="Ikke nok plads til at danse" />
+                Ikke nok plads til at danse</label
+              >
+              <label
+                ><input
+                  type="checkbox"
+                  value="Får spildt drink efter drink på sig"
+                />
+                Får spildt drink efter drink på sig</label
+              >
+              <label
+                ><input
+                  type="checkbox"
+                  value="Mangler et 'tak' efter en hjælpende hånd"
+                />
+                Mangler et 'tak' efter en hjælpende hånd</label
+              >
+              <label
+                ><input
+                  type="checkbox"
+                  value="Venter på toilettet, mens nogen holder 'hyggeklub' derinde"
+                />
+                Venter på toilettet, mens nogen holder “hyggeklub”
+                derinde</label
+              >
+              <label
+                ><input
+                  type="checkbox"
+                  value="Bliver ignoreret, når man prøver at skabe god stemning"
+                />
+                Bliver ignoreret, når man prøver at skabe god stemning</label
+              >
+              <label
+                ><input
+                  type="checkbox"
+                  value="Står fastklemt i garderobekøen, mens ingen rykker sig"
+                />
+                Står fastklemt i garderobekøen, mens ingen rykker sig</label
+              >
+              <label
+                ><input
+                  type="checkbox"
+                  value="Prøver at danse, men nogen står bare og filmer"
+                />
+                Prøver at danse, men nogen står bare og filmer</label
+              >
+              <label
+                ><input
+                  type="checkbox"
+                  value="Føler at stemningen dør, fordi alle kigger på deres telefoner"
+                />
+                Føler at stemningen dør, fordi alle kigger på deres
+                telefoner</label
+              >
+            </div>
+
+            <label for="other">Andet:</label>
+            <textarea
+              id="other"
+              name="other"
+              placeholder="Skriv andet her..."
+            ></textarea>
+
+            <button type="submit" class="submit-btn">Indsend →</button>
+          </form>
+        </section>
+
+        <!-- Højre boks -->
+        <section id="form-summary">
+          <h2>Opsamling</h2>
+          <article id="summary-output" class="placeholder">
+            <p>Udfyld formularen for at se din opsamling her.</p>
+          </article>
+        </section>
+      </div>
+    </main>
+<footer>
+      <nav class="some">
+        <ul>
+          <li><a href=""> <strong> Fluens klubguide:</strong></a></li>
+          <li><a href="">Om os</a></li>
+          <li><a href="">Vores historie</a></li>
+          <li><a href="">Fluerne</a></li>
+        </ul>
+      </nav>
+      <nav class="another">
+        <ul>
+          <li><a href=""><strong> Sociale medier:</strong></a></li>
+          <li><a href="">Facebook</a></li>
+          <li><a href="">Instagram</a></li>
+          <li><a href="">Tiktok</a></li>
+        </ul>
+      </nav>
+      <nav class="yetanother">
+        <ul>
+          <li><a href=""><strong> Kontakt:</strong></a></li>
+          <li><a href="">Ofte stillede spørgsmål (FAQ)
+</a></li>
+          <li><a href="">Email: fluens@klubguide.dk
+</a></li>
+          <li><a href="">Telefon: +45 XX XX XX XX
+</a></li>
+        </ul>
+        <nav class="yetanother">
+        <ul>
+          <li><a href=""><strong> Juridisk:</strong></a></li>
+          <li><a href="">Privatlivspolitik</a></li>
+          <li><a href="">Cookiepolitik</a></li>
+          <li><a href="">Brugsvilkår</a></li>
+        </ul>
+      </nav>
+    </footer>
+    <script src="js/burger.js" defer></script>
+    <script src="js/form.js"></script>
+    <script src="js/darkmode.js"></script>
+    <!-- <script src="js/main.js"></script> -->
+  </body>
+</html>
